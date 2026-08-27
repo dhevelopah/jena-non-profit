@@ -1,10 +1,10 @@
 export const site = {
-  name: "Tariro Children's Trust",
-  shortName: "Tariro",
+  name: "Jena Children's Trust",
+  shortName: "Jena",
   tagline: "Hope for every child in Zimbabwe.",
   description:
-    "Tariro Children's Trust supports vulnerable children across Zimbabwe with healthcare, nutrition, education, and family care — so every child gets the chance to grow up well.",
-  email: "hello@tarirochildrenstrust.org",
+    "Jena Children's Trust supports vulnerable children across Zimbabwe with healthcare, nutrition, education, and family care — so every child gets the chance to grow up well.",
+  email: "hello@jenachildrenstrust.org",
   phone: "+263 4 700 000",
   address: "14 Josiah Chinamano Ave, Harare, Zimbabwe",
   socials: {

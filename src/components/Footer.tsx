@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="md:col-span-2">
           <div className="flex items-center gap-2.5">
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-terracotta text-base font-bold text-white">
-              T
+              J
             </span>
             <span className="font-display text-lg font-semibold text-white">{site.name}</span>
           </div>

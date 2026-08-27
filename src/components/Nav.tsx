@@ -12,7 +12,7 @@ export default function Nav() {
       <div className="container-page flex h-18 items-center justify-between py-3">
         <Link href="/" className="flex items-center gap-2.5 shrink-0" onClick={() => setOpen(false)}>
           <span className="flex h-10 w-10 items-center justify-center rounded-full bg-terracotta text-lg font-bold text-white">
-            T
+            J
           </span>
           <span className="font-display text-lg font-semibold leading-tight text-foreground">
             {site.name}
