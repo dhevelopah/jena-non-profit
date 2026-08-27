@@ -34,7 +34,7 @@ export default function AboutPage() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/images/about-team.jpg"
+            src="/images/about-team.webp"
             alt="Children gathered together for a group photo"
             fill
             priority
@@ -90,7 +90,7 @@ export default function AboutPage() {
 
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl lg:aspect-auto lg:h-full">
             <Image
-              src="/images/donate-hero.jpg"
+              src="/images/donate-hero.webp"
               alt="Children in a village community setting"
               fill
               sizes="(min-width: 1024px) 40vw, 100vw"

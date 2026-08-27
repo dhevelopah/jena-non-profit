@@ -12,7 +12,7 @@ export default function Home() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/images/hero-children.jpg"
+            src="/images/hero-children.webp"
             alt="Children playing together outdoors in Zimbabwe"
             fill
             priority
@@ -62,7 +62,7 @@ export default function Home() {
         <div className="container-page grid items-center gap-12 lg:grid-cols-2">
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-3xl">
             <Image
-              src="/images/hero-classroom.jpg"
+              src="/images/hero-classroom.webp"
               alt="A pupil writing on the blackboard in a renovated classroom"
               fill
               sizes="(min-width: 1024px) 40vw, 100vw"

@@ -21,7 +21,7 @@ export default function DonatePage() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/images/donate-hero.jpg"
+            src="/images/donate-hero.webp"
             alt="Children in a village community setting"
             fill
             priority
